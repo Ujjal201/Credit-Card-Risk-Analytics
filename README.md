@@ -4,6 +4,8 @@
 
 A reproducible, AI-assisted portfolio case study exploring how historical repayment patterns are associated with next-month credit card default. The notebook has been run and validated against all **30,000 observations** in the original UCI dataset.
 
+![Verified credit-risk findings: default rates by repayment history](assets/risk-summary.svg)
+
 ## Business question
 
 Which repayment patterns are associated with default, and where should an analyst investigate further?
