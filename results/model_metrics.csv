@@ -1,0 +1,2 @@
+test_clients,test_default_rate,roc_auc,average_precision,precision_at_0_5,recall_at_0_5
+7500,0.2212,0.7280660013979043,0.5090540515141212,0.6547277936962751,0.2754671488848704
